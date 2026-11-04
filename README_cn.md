@@ -71,32 +71,7 @@ NVIDIA 已停止维护 Isaac Gym、改推 Isaac Lab，新项目建议从
 
 ## TRON1 开源生态
 
-TRON1 有一整套开源仓库，覆盖从机器人模型到真机运行的全流程。这里是总导航，其他 TRON1 仓库都会链接到这里。
-
-```
-tron1-robot-description ──► tron1-rl-isaaclab / tron1-rl-isaacgym ──► ONNX 策略 ──► tron1-mujoco-sim ──► tron1-rl-deploy-{ros, ros2, python} ──► TRON1
-       （机器人模型）                    （训练）                                     （sim-to-sim 验证）          （真机运行）
-```
-
-**从哪里开始**
-
-- **还没有机器人？** 在 [tron1-mujoco-sim](https://github.com/limxdynamics/tron1-mujoco-sim) 里运行 [tron1-rl-deploy-python](https://github.com/limxdynamics/tron1-rl-deploy-python) 自带的预训练策略，不用训练就能看到效果。
-- **训练自己的策略：** 新项目建议用 [tron1-rl-isaaclab](https://github.com/limxdynamics/tron1-rl-isaaclab)（NVIDIA 已停止维护 Isaac Gym、改推 Isaac Lab）；已经在用 Isaac Gym 的话，用本仓库即可。
-- **在真机上运行：** 用 [tron1-rl-deploy-ros](https://github.com/limxdynamics/tron1-rl-deploy-ros)、[tron1-rl-deploy-ros2](https://github.com/limxdynamics/tron1-rl-deploy-ros2) 或 [tron1-rl-deploy-python](https://github.com/limxdynamics/tron1-rl-deploy-python) 部署导出的 ONNX 策略。
-
-| 环节 | 仓库 | 作用 |
-|---|---|---|
-| 机器人模型 | [tron1-robot-description](https://github.com/limxdynamics/tron1-robot-description) | URDF / Xacro / MJCF 模型，支持 ROS 1/2、MuJoCo、Gazebo |
-| 仿真 | [tron1-mujoco-sim](https://github.com/limxdynamics/tron1-mujoco-sim) | MuJoCo 仿真器，接口和真机一致（`limxsdk`） |
-| 仿真 | [tron1-gazebo-ros](https://github.com/limxdynamics/tron1-gazebo-ros) · [tron1-gazebo-ros2](https://github.com/limxdynamics/tron1-gazebo-ros2) | Gazebo 仿真，ROS Noetic · ROS 2 Iron |
-| 训练 | [tron1-rl-isaaclab](https://github.com/limxdynamics/tron1-rl-isaaclab) | 基于 Isaac Lab 的 RL 训练，新项目推荐 |
-| 训练 | **tron1-rl-isaacgym**（本仓库） | 基于 Isaac Gym 的 RL 训练 |
-| 部署 | [tron1-rl-deploy-python](https://github.com/limxdynamics/tron1-rl-deploy-python) | Python 部署，含预训练策略 |
-| 部署 | [tron1-rl-deploy-ros](https://github.com/limxdynamics/tron1-rl-deploy-ros) · [tron1-rl-deploy-ros2](https://github.com/limxdynamics/tron1-rl-deploy-ros2) | ROS Noetic · ROS 2 Iron 部署 |
-| 部署 | [tron1-rl-deploy-arm](https://github.com/limxdynamics/tron1-rl-deploy-arm) | 带机械臂的 TRON1 RL 部署 |
-| 应用 | [tron1-ss](https://github.com/limxdynamics/tron1-ss) | 激光 SLAM 与导航：建图、定位、路径规划 |
-| 应用 | [tron1-agent](https://github.com/limxdynamics/tron1-agent) | 语音交互 AI Agent：语音指令、大模型对话、机器人动作 |
-| SDK | [limxsdk-lowlevel](https://github.com/limxdynamics/limxsdk-lowlevel) | 底层运动控制 SDK（C++ / Python），仿真和部署代码都依赖它 |
+TRON1 全部仓库、它们之间的关系和上手路线，都整理在 [LimX 快速上手的 TRON1 一节](https://github.com/limxdynamics/limxdynamics/blob/main/doc/quickstart_cn.md#tron1)。
 
 ## 策略看到什么
 
