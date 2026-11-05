@@ -6,16 +6,13 @@
   <b>English</b> | <a href="README_cn.md">中文</a>
 </p>
 
-<!-- limx-community:start -->
-<!-- Managed by limxdynamics/limxdynamics/.github/community/sync_community.py; QR code: doc/wechat_qr.png in that repo -->
-<p align="center"><a href="https://github.com/limxdynamics/limxdynamics/blob/main/doc/wechat_qr.png"><img src="https://img.shields.io/badge/Join%20Our%20WeChat%20Community-All%20Projects%20Welcome-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="WeChat Community"></a></p>
-<!-- limx-community:end -->
-
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-BSD--3--Clause-2f6feb" alt="License: BSD-3-Clause"></a>
   <img src="https://img.shields.io/badge/Isaac%20Gym-Preview%204-76b900" alt="Isaac Gym Preview 4">
   <img src="https://img.shields.io/badge/Python-3.8-2f6feb" alt="Python 3.8">
   <img src="https://img.shields.io/badge/PyTorch-2.2%20%2F%20CUDA%2012.1-ee4c2c" alt="PyTorch 2.2 / CUDA 12.1">
+  <a href="https://github.com/leggedrobotics/legged_gym"><img src="https://img.shields.io/badge/fork%20of-leggedrobotics%2Flegged__gym-2f6feb" alt="Fork of leggedrobotics/legged_gym"></a>
+  <a href="https://github.com/limxdynamics/limxdynamics/blob/main/doc/wechat_qr.png"><img src="https://img.shields.io/badge/WeChat-Developer%20Community-07C160?logo=wechat&logoColor=white" alt="WeChat Community"></a>
 </p>
 
 # TRON1 RL (Isaac Gym)
